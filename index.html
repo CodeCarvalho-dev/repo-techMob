@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechMobile - Os melhores celulares você encontra aqui!</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">
+                <i class="fas fa-mobile-alt"></i>
+                <span>TechMobile</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Produtos</a></li>
+                <li><a href="#features">Recursos</a></li>
+                <li><a href="#contact">Contato</a></li>
+            </ul>
+            <div class="cart-icon">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count">0</span>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+     <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Descubra o Smartphone <span class="highlight">Perfeito</span> para você</h1>
+            <p>Tecnologia de ponta, design inovador e desempenho excepcional. Os melhores celulares com preços imperdíveis!</p>
+            <div class="hero-buttons">
+                <a href="#products" class="btn btn-primary">Ver Ofertas</a>
+                <a href="#features" class="btn btn-secondary">Conheça Recursos</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Smartphone moderno">
+        </div>
+     </section>
+
+     <!-- Products Section -->
+      <section id="products" class="products">
+        <h2>Nossos <span class="highlight">Celulares</span></h2>
+        <p class="section-subtitle">Selecione o modelo ideal para suas necessidades</p>
+
+        <div class="product-filter">
+            <button class="filter-btn active" data-filter="all">Todos</button>
+            <button class="filter-btn" data-filter="apple">Apple</button>
+            <button class="filter-btn" data-filter="samsung">Samsung</button>
+            <button class="filter-btn" data-filter="xiaomi">Xiaomi/Redmi</button>
+        </div>
+
+        <div class="product-grid" id="product-grid">
+            <!-- via js -->
+        </div>
+      </section>
+
+      <!-- Features Section -->
+       <section id="features" class="features">
+        <h2>Por que escolher <span class="highlight">nossos produtos?</span></h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <i class="fas fa-truck"></i>
+                <h3>Frete Grátis</h3>
+                <p>Entrega rápida para todo Brasil</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-shield-alt"></i>
+                <h3>Garantia de 1 ano</h3>
+                <p>12 meses de garantia oficial</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-credit-card"></i>
+                <h3>Parcele em 12x</h3>
+                <p>Sem juros no cartão de crédito</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-headset"></i>
+                <h3>Suporte 24h/7d</h3>
+                <p>Atendimento personalizado</p>
+            </div>
+        </div>
+       </section>
+
+       <!-- Contact Section -->
+       <section id="contact" class="contact">
+            <h2>Fale <span class="highlight">Conosco</span></h2>
+            <div class="contact-container">
+                <form id="contact-form" class="contact-form">
+                    <input type="text" placeholder="Seu nome" required>
+                    <input type="text" placeholder="Seu email" required>
+                    <textarea placeholder="Sua mensagem" rows="5" required></textarea>
+                    <button type="submit" class="btn btn-primary">Enviar Mensagem</button>
+                </form>
+                <div class="contact-info">
+                    <h3>Informações de Contato</h3>
+                    <p><i class="fas fa-phone"></i> (47) 99999-9999</p>
+                    <p><i class="fas fa-envelope"></i>contato@techmobile.com</p>
+                    <p><i class="fas fa-map-market-alt"></i>Santa Catarina</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+       </section>
+
+       <!-- Newsletter -->
+        <section class="newsletter">
+            <div class="newsletter-content">
+                <h3>Receba Ofertas Exclusivas</h3>
+                <p>Cadastre-se e ganhe 10% de desconto na primeira compra!</p>
+                <form class="newsletter-form" id="newsletter-form">
+                    <input type="email" placeholder="Digite seu email" required>
+                    <button type="submit" class="btn btn-primary">Assinar</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Footer -->
+         <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>TechMobile</h4>
+                    <p>Sua loja de celulares de confiança desde 2022</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="#home">Início</a></li>
+                        <li><a href="#products">Produtos</a></li>
+                        <li><a href="#features">Recursos</a></li>
+                        <li><a href="#contact">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Formas de Pagamento</h4>
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-amex"></i>
+                    <i class="fab fa-pix"></i>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 CodeCarvalho by Gabriele Carvalho. Todos os direitos reservados.</p>
+            </div>
+         </footer>
+         <script src="script.js"></script>
+</body>
+</html>

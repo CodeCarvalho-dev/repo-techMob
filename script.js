@@ -5,7 +5,7 @@ const products = [
         name: "iPhone 14 Pro Max",
         brand: "apple",
         price: 4299.99,
-        image: "https://images.kabum.com.br/produtos/fotos/393973/iphone-14-pro-max-512gb-preto-espacial-tela-6-7-camera-tripla-12mp-selfie-12mp-mqaf3be-a_1666098428_gg.jpg",
+        image: "img/iphone14promax.jpg",
         description: "O mais avançado iPhone já criado"
     },
     {
@@ -13,7 +13,7 @@ const products = [
         name: "Samsung Galaxy S23 Ultra",
         brand: "samsung",
         price: 2799.99,
-        image: "https://fujiokadistribuidor.vteximg.com.br/arquivos/ids/287369",
+        image: "img/s23ultra.png",
         description: "Câmera de 200MP e S Pen inclusa"
     },
     {
@@ -21,7 +21,7 @@ const products = [
         name: "Xiaomi 13 Pro",
         brand: "xiaomi",
         price: 1699.99,
-        image: "https://i.zst.com.br/thumbs/12/17/17/-1110292907.jpg",
+        image: "img/xiaomi13pro.jpg",
         description: "Câmera Leica e processador Snapdragon"
     },
     {
@@ -29,7 +29,7 @@ const products = [
         name: "iPhone 14",
         brand: "apple",
         price: 3990.99,
-        image: "https://cdn.awsli.com.br/600x450/1919/1919257/produto/216462450/001-pr3jy6lvcz.jpg",
+        image: "img/iphone14.jpg",
         description: "Poderoso e elegante"
     },
     {
@@ -37,7 +37,7 @@ const products = [
         name: "Samsung Galaxy S23",
         brand: "samsung",
         price: 2599.99,
-        image: "https://samsungbrshop.vtexassets.com/arquivos/ids/222096-1200-auto?v=638310012670400000&width=1200&height=auto&aspect=true",
+        image: "img/s23.jpeg",
         description: "Compacto e poderoso"
     },
     {
@@ -45,7 +45,7 @@ const products = [
         name: "Xiaomi 12",
         brand: "xiaomi",
         price: 1299.99,
-        image: "https://comprarevender.online/wp-content/uploads/2024/07/D_NQ_NP_701916-MLU75174252910_032024-F.jpg",
+        image: "img/xiaomi12.jpg",
         description: "Ótimo custo-benefício"
     }
 ];
